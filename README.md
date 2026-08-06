@@ -67,7 +67,7 @@ In this project, I developed a complete end-to-end machine learning application 
 ### Live Demo
 
 **Streamlit Application**
-http://neurofive-ml-track-7rqncpotj3un8kb5vgdocu.streamlit.app/
+https://laptop-price-prediction-emfqnhwogiapppcxpapptigz.streamlit.app/
 
 ### Conclusion
 
